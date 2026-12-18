@@ -1,6 +1,6 @@
 module bridge
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/coder/websocket v1.8.15
