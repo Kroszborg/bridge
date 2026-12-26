@@ -16,3 +16,7 @@
 {$BRIDGE_API_HOST} {
 	reverse_proxy api:8080
 }
+
+# Other sites on the same server, if any: put *.caddy files in the caddy_config volume, under
+# sites/. Deploys replace this file but never touch that folder. No files there is fine.
+import /config/sites/*.caddy
