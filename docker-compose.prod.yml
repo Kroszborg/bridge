@@ -12,7 +12,7 @@ services:
     ports: !reset []
 
   caddy:
-    image: caddy:2.10-alpine
+    image: caddy:2.11-alpine
     restart: unless-stopped
     environment:
       BRIDGE_SITE_HOST: ${BRIDGE_SITE_HOST:?set BRIDGE_SITE_HOST in .env}
